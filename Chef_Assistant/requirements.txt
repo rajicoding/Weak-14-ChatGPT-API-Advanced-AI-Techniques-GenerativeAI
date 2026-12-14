@@ -1,0 +1,7 @@
+google-generativeai
+panel
+pandas
+numpy
+scikit-learn
+nltk
+python-dotenv
